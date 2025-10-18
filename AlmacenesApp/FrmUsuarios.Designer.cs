@@ -28,25 +28,27 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.DtgUsers = new System.Windows.Forms.DataGridView();
+            this.DtgUsuarios = new System.Windows.Forms.DataGridView();
             this.BtnAgregar = new System.Windows.Forms.Button();
             this.BtnBorrar = new System.Windows.Forms.Button();
             this.BtnCancelar = new System.Windows.Forms.Button();
             this.BtnSalir = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.TxtBuscar = new System.Windows.Forms.TextBox();
-            ((System.ComponentModel.ISupportInitialize)(this.DtgUsers)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.DtgUsuarios)).BeginInit();
             this.SuspendLayout();
             // 
-            // DtgUsers
+            // DtgUsuarios
             // 
-            this.DtgUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.DtgUsers.Location = new System.Drawing.Point(12, 102);
-            this.DtgUsers.Name = "DtgUsers";
-            this.DtgUsers.RowHeadersWidth = 51;
-            this.DtgUsers.RowTemplate.Height = 24;
-            this.DtgUsers.Size = new System.Drawing.Size(825, 324);
-            this.DtgUsers.TabIndex = 0;
+            this.DtgUsuarios.AllowUserToAddRows = false;
+            this.DtgUsuarios.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.DtgUsuarios.Location = new System.Drawing.Point(12, 102);
+            this.DtgUsuarios.Name = "DtgUsuarios";
+            this.DtgUsuarios.RowHeadersWidth = 51;
+            this.DtgUsuarios.RowTemplate.Height = 24;
+            this.DtgUsuarios.Size = new System.Drawing.Size(825, 324);
+            this.DtgUsuarios.TabIndex = 0;
+            this.DtgUsuarios.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DtgUsuarios_CellClick);
             // 
             // BtnAgregar
             // 
@@ -56,6 +58,7 @@
             this.BtnAgregar.TabIndex = 1;
             this.BtnAgregar.Text = "Agregar";
             this.BtnAgregar.UseVisualStyleBackColor = true;
+            this.BtnAgregar.Click += new System.EventHandler(this.BtnAgregar_Click);
             // 
             // BtnBorrar
             // 
@@ -65,6 +68,7 @@
             this.BtnBorrar.TabIndex = 2;
             this.BtnBorrar.Text = "Borrar";
             this.BtnBorrar.UseVisualStyleBackColor = true;
+            this.BtnBorrar.Click += new System.EventHandler(this.BtnBorrar_Click);
             // 
             // BtnCancelar
             // 
@@ -74,6 +78,7 @@
             this.BtnCancelar.TabIndex = 3;
             this.BtnCancelar.Text = "Cancelar";
             this.BtnCancelar.UseVisualStyleBackColor = true;
+            this.BtnCancelar.Click += new System.EventHandler(this.BtnCancelar_Click);
             // 
             // BtnSalir
             // 
@@ -101,6 +106,7 @@
             this.TxtBuscar.Name = "TxtBuscar";
             this.TxtBuscar.Size = new System.Drawing.Size(638, 22);
             this.TxtBuscar.TabIndex = 6;
+            this.TxtBuscar.TextChanged += new System.EventHandler(this.TxtBuscar_TextChanged);
             // 
             // FrmUsuarios
             // 
@@ -113,10 +119,13 @@
             this.Controls.Add(this.BtnCancelar);
             this.Controls.Add(this.BtnBorrar);
             this.Controls.Add(this.BtnAgregar);
-            this.Controls.Add(this.DtgUsers);
+            this.Controls.Add(this.DtgUsuarios);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "FrmUsuarios";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmUsuarios";
-            ((System.ComponentModel.ISupportInitialize)(this.DtgUsers)).EndInit();
+            this.Load += new System.EventHandler(this.FrmUsuarios_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.DtgUsuarios)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -124,7 +133,7 @@
 
         #endregion
 
-        private System.Windows.Forms.DataGridView DtgUsers;
+        private System.Windows.Forms.DataGridView DtgUsuarios;
         private System.Windows.Forms.Button BtnAgregar;
         private System.Windows.Forms.Button BtnBorrar;
         private System.Windows.Forms.Button BtnCancelar;

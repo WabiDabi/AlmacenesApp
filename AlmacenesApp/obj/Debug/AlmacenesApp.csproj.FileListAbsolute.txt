@@ -52,3 +52,4 @@ C:\Users\Lemon\source\repos\AlmacenesApp\AlmacenesApp\obj\Debug\AlmacenesApp.pdb
 C:\Users\Lemon\source\repos\AlmacenesApp\AlmacenesApp\obj\Debug\AlmacenesApp.MenuPrincipal.resources
 C:\Users\Lemon\source\repos\AlmacenesApp\AlmacenesApp\obj\Debug\AlmacenesApp.frmLogin.resources
 C:\Users\Lemon\source\repos\AlmacenesApp\AlmacenesApp\obj\Debug\AlmacenesApp.FrmUsuarios.resources
+C:\Users\Lemon\source\repos\AlmacenesApp\AlmacenesApp\obj\Debug\AlmacenesApp.FrmAgregarUsuario.resources

@@ -22,6 +22,20 @@ namespace AccesoDatos
             string query = $"SELECT\r\n    u.Id AS ID_Usuario,\r\n    u.NombreUsuario,\r\n    u.Email,\r\n    m.nombre AS Nombre_Modulo,\r\n    up.permiso_escritura AS Permiso_Escritura,\r\n    up.permiso_leer_abrir AS Permiso_Leer_Abrir\r\nFROM\r\n    usuarios u\r\nJOIN\r\n    usuarios_permisos up ON u.Id = up.usuario_id\r\nJOIN\r\n    modulos m ON up.modulo_id = m.id\r\nWHERE\r\n    u.NombreUsuario = '{nombreUsuario}' AND u.Clave = '{clave}'\r\nORDER BY\r\n    u.NombreUsuario, m.nombre;";
             return _conexion.Consultar(query, "usuarios");
         }
-
+        public DataSet ObtenerUsuario()
+        {
+            string query = $"SELECT Id, NombreUsuario, Email FROM usuarios";
+            return _conexion.Consultar(query, "usuarios");
+        }
+        public string AgregarUsuario(string nombreUsuario, string clave, string email)
+        {
+            string query = $"INSERT INTO usuarios (NombreUsuario, Clave, Email) \r\nVALUES ('{nombreUsuario}', '{clave}', '{email}');";
+            return _conexion.Comando(query);
+        }
+        public string EliminarUsuario(int id)
+        {
+            string query = $"DELETE FROM usuarios WHERE Id = {id}";
+            return _conexion.Comando(query);
+        }
     }
 }
