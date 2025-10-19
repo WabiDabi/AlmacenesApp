@@ -26,15 +26,21 @@ namespace AlmacenesApp
             string clave = txtClave.Text.Trim();
             string email = txtEmail.Text.Trim();
 
-            if(string.IsNullOrEmpty(nombre)  || string.IsNullOrEmpty(clave))
+
+            if (string.IsNullOrWhiteSpace(nombre) || string.IsNullOrWhiteSpace(clave))
             {
-                MessageBox.Show($"Debe ingresar el nombre de usuario y contraseña", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Debe ingresar nombre de usuario y contraseña.", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            string resultado = _usuarioManejador.AgregarUsuario(nombre, clave, email);
-            if(resultado.StartsWith("Correcto"))
+
+            int tipoPermiso = chkAdmin.Checked ? 2 : 1; 
+
+            UsuarioManejador usuarioManejador = new UsuarioManejador();
+            string resultado = usuarioManejador.AgregarUsuario(nombre, clave, email, tipoPermiso);
+
+            if (resultado.StartsWith("Correcto"))
             {
-                MessageBox.Show("Usuario agregado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Usuario creado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 this.DialogResult = DialogResult.OK;
                 this.Close();
             }

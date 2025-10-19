@@ -67,11 +67,9 @@ namespace LogicaNegocio
             DataSet ds = _usuarioAccesoDatos.ObtenerUsuario();
             return ds.Tables.Count > 0 ? ds.Tables[0] : new DataTable();
         }
-        public string AgregarUsuario(string nombre, string clave, string email)
+        public string AgregarUsuario(string nombreUsuario, string clave, string email, int tipoPermiso)
         {
-            if (string.IsNullOrEmpty(nombre) || string.IsNullOrEmpty(clave))
-                return "Debe ingresar in nombre de usuario y una clave.";
-            return _usuarioAccesoDatos.AgregarUsuario(nombre,clave, email);
+            return _usuarioAccesoDatos.AgregarUsuario(nombreUsuario, clave, email, tipoPermiso);
         }
         public string EliminarUsuario(int id)
         {

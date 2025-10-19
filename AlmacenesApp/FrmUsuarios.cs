@@ -7,19 +7,22 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Entidades;
 using LogicaNegocio;
 
 namespace AlmacenesApp
 {
     public partial class FrmUsuarios : Form
     {
+        private Usuario _usuario;
         private UsuarioManejador _usuarioManejador;
         private DataTable _tablaUsuarios;
         private int _usuarioSeleccionadoId = 0;
-        public FrmUsuarios()
+        public FrmUsuarios(Usuario usuario)
         {
             InitializeComponent();
             _usuarioManejador = new UsuarioManejador();
+            _usuario = usuario;
         }
 
         private void BtnSalir_Click(object sender, EventArgs e)
@@ -30,6 +33,18 @@ namespace AlmacenesApp
         private void FrmUsuarios_Load(object sender, EventArgs e)
         {
             CargarUsuarios();
+            BtnAgregar.Enabled = false;
+            BtnBorrar.Enabled = false;
+
+            foreach (var permiso in _usuario.Permisos)
+            {             
+
+                if (permiso.NombreModulo.Equals("usuarios", StringComparison.OrdinalIgnoreCase))
+                {
+                    BtnAgregar.Enabled = !permiso.PermisoEscritura;
+                    BtnBorrar.Enabled = !permiso.PermisoEscritura;
+                }
+            }
         }
         private void CargarUsuarios()
         {

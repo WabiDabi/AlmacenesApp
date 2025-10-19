@@ -30,7 +30,10 @@ namespace AlmacenesApp
             foreach (var permiso in _usuario.Permisos)
             {
 
-
+                MessageBox.Show(
+                    $"Módulo: {permiso.NombreModulo}\n" +
+                    $"Escritura: {permiso.PermisoEscritura}\n" +
+                    $"Lectura: {permiso.PermisoLeerAbrir}");
                 if (permiso.NombreModulo.Equals("usuarios", StringComparison.OrdinalIgnoreCase))
                 {
                     productosToolStripMenuItem.Enabled = permiso.PermisoLeerAbrir;
@@ -54,8 +57,12 @@ namespace AlmacenesApp
 
         private void usuariosToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            FrmUsuarios frmusu = new FrmUsuarios();
-            frmusu.Show();
+            var permisoUsuarios = _usuario.Permisos
+        .FirstOrDefault(p => p.NombreModulo.Equals("usuarios", StringComparison.OrdinalIgnoreCase));
+
+                FrmUsuarios frmUsuarios = new FrmUsuarios(_usuario);
+                frmUsuarios.ShowDialog();
+            
         }
     }
 }

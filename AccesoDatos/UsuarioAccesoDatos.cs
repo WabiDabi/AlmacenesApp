@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
@@ -27,11 +28,28 @@ namespace AccesoDatos
             string query = $"SELECT Id, NombreUsuario, Email FROM usuarios";
             return _conexion.Consultar(query, "usuarios");
         }
-        public string AgregarUsuario(string nombreUsuario, string clave, string email)
+        public string AgregarUsuario(string nombreUsuario, string clave, string email, int tipoPermiso)
         {
-            string query = $"INSERT INTO usuarios (NombreUsuario, Clave, Email) \r\nVALUES ('{nombreUsuario}', '{clave}', '{email}');";
-            return _conexion.Comando(query);
+            try
+            {
+                string query = "CALL sp_AgregarUsuario(@p_NombreUsuario, @p_Clave, @p_Email, @p_PermisoDefault)";
+                MySqlCommand cmd = new MySqlCommand(query);
+                cmd.Parameters.AddWithValue("@p_NombreUsuario", nombreUsuario);
+                cmd.Parameters.AddWithValue("@p_Clave", clave);
+                cmd.Parameters.AddWithValue("@p_Email", email);
+                cmd.Parameters.AddWithValue("@p_PermisoDefault", tipoPermiso);
+
+                _conexion.EjecutarComando(cmd);
+
+                return "Usuario creado correctamente";
+            }
+            catch (Exception ex)
+            {
+                return $"Error al crear usuario: {ex.Message}";
+            }
         }
+
+
         public string EliminarUsuario(int id)
         {
             string query = $"DELETE FROM usuarios WHERE Id = {id}";

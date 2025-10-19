@@ -70,5 +70,15 @@ namespace AccesoDatos
 
             return ds;
         }
+        public void EjecutarComando(MySqlCommand comando)
+        {
+            using (MySqlConnection con = new MySqlConnection(_connectionString))
+            {
+                comando.Connection = con;
+                con.Open();
+                comando.ExecuteNonQuery();
+                con.Close();
+            }
+        }
     }
 }

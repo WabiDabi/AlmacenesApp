@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\accesodatos\\usuarioaccesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\usuarioaccesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\lemon\\source\\repos\\almacenesapp\\accesodatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -19,63 +31,48 @@
       "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|c:\\users\\lemon\\source\\repos\\almacenesapp\\almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|c:\\users\\lemon\\source\\repos\\almacenesapp\\almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{779D9C21-148C-4259-8E94-BA7A050D550E}|LogicaNegocio\\LogicaNegocio.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\logicanegocio\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{779D9C21-148C-4259-8E94-BA7A050D550E}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|solutionrelative:entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\entidades\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|solutionrelative:entidades\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\frmusuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\frmusuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\menuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\menuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\entidades\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|solutionrelative:entidades\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA03312-A6C8-4FC9-878C-B42F0EC01A47}|Entidades\\Entidades.csproj|solutionrelative:entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D9C21-148C-4259-8E94-BA7A050D550E}|LogicaNegocio\\LogicaNegocio.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\logicanegocio\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D9C21-148C-4259-8E94-BA7A050D550E}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\accesodatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\lemon\\source\\repos\\almacenesapp\\accesodatos\\usuarioaccesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A839B6D-B370-43CA-A9A9-E34B355E24E6}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\usuarioaccesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AlmacenesApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\almacenesapp\\menuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F3E63A-1FFA-46C0-8C86-376EF01E81C2}|AlmacenesApp\\AlmacenesApp.csproj|solutionrelative:almacenesapp\\menuprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -85,7 +82,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -105,20 +102,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FrmAgregarUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmAgregarUsuario.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\FrmAgregarUsuario.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmAgregarUsuario.cs",
-              "RelativeToolTip": "AlmacenesApp\\FrmAgregarUsuario.cs",
-              "ViewState": "AQIAAA4AAAAAAAAAAAAewCgAAAAQAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T20:39:38.366Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "FrmAgregarUsuario.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmAgregarUsuario.cs",
               "RelativeDocumentMoniker": "AlmacenesApp\\FrmAgregarUsuario.cs",
@@ -130,71 +114,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "UsuarioManejador.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\LogicaNegocio\\UsuarioManejador.cs",
-              "RelativeDocumentMoniker": "LogicaNegocio\\UsuarioManejador.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\LogicaNegocio\\UsuarioManejador.cs",
-              "RelativeToolTip": "LogicaNegocio\\UsuarioManejador.cs",
-              "ViewState": "AQIAADMAAAAAAAAAAAAowEAAAAAqAAAA",
+              "DocumentIndex": 1,
+              "Title": "MenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AlmacenesApp\\MenuPrincipal.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T16:28:47.051Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\Form1.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs [Dise\u00F1o]",
-              "RelativeToolTip": "AlmacenesApp\\Form1.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T15:25:29.799Z",
+              "WhenOpened": "2025-10-14T17:10:28.088Z",
               "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\Form1.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs",
-              "RelativeToolTip": "AlmacenesApp\\Form1.cs",
-              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB4AAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T17:02:04.388Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Conexion.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\Conexion.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Conexion.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\Conexion.cs",
-              "RelativeToolTip": "AccesoDatos\\Conexion.cs",
-              "ViewState": "AQIAAA4AAAAAAAAAAAAQwBoAAAAdAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T15:27:47.85Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UsuarioAccesoDatos.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\UsuarioAccesoDatos.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\UsuarioAccesoDatos.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\UsuarioAccesoDatos.cs",
-              "RelativeToolTip": "AccesoDatos\\UsuarioAccesoDatos.cs",
-              "ViewState": "AQIAAAkAAAAAAAAAAAAmwCMAAAAJAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T16:19:45.539Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "FrmUsuarios.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.cs",
               "RelativeDocumentMoniker": "AlmacenesApp\\FrmUsuarios.cs",
@@ -206,33 +138,84 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "FrmUsuarios.cs",
               "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.cs",
               "RelativeDocumentMoniker": "AlmacenesApp\\FrmUsuarios.cs",
               "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.cs",
               "RelativeToolTip": "AlmacenesApp\\FrmUsuarios.cs",
-              "ViewState": "AQIAAEoAAAAAAAAAAAAewGIAAAAhAAAA",
+              "ViewState": "AQIAAA4AAAAAAAAAAIAxwCIAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-16T14:27:59.609Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\Entidades\\Usuario.cs",
-              "RelativeDocumentMoniker": "Entidades\\Usuario.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\Entidades\\Usuario.cs",
-              "RelativeToolTip": "Entidades\\Usuario.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA8AAAA",
+              "DocumentIndex": 0,
+              "Title": "MenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs",
+              "RelativeToolTip": "AlmacenesApp\\MenuPrincipal.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAIAwwEAAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T16:13:08.385Z",
+              "WhenOpened": "2025-10-14T17:19:50.594Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 8,
+              "Title": "FrmUsuarios.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.Designer.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\FrmUsuarios.Designer.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.Designer.cs",
+              "RelativeToolTip": "AlmacenesApp\\FrmUsuarios.Designer.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAIA9wDkAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:28:08.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AlmacenesApp\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T15:25:29.799Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.cs",
+              "RelativeToolTip": "AlmacenesApp\\Form1.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAADgvzEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:02:04.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.Designer.cs",
+              "RelativeToolTip": "AlmacenesApp\\Form1.Designer.cs",
+              "ViewState": "AQIAAFIAAAAAAAAAAIAwwGgAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:36:15.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Permisos.cs",
               "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\Entidades\\Permisos.cs",
               "RelativeDocumentMoniker": "Entidades\\Permisos.cs",
@@ -245,19 +228,85 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MenuPrincipal.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\MenuPrincipal.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs [Dise\u00F1o]",
-              "RelativeToolTip": "AlmacenesApp\\MenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "Entidades\\Usuario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T17:10:28.088Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-10-14T16:13:08.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmAgregarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmAgregarUsuario.cs",
+              "RelativeDocumentMoniker": "AlmacenesApp\\FrmAgregarUsuario.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmAgregarUsuario.cs",
+              "RelativeToolTip": "AlmacenesApp\\FrmAgregarUsuario.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAnwBgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T20:39:38.366Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
+              "Title": "UsuarioManejador.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\LogicaNegocio\\UsuarioManejador.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\UsuarioManejador.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\LogicaNegocio\\UsuarioManejador.cs",
+              "RelativeToolTip": "LogicaNegocio\\UsuarioManejador.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAowEgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:28:47.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\Conexion.cs",
+              "RelativeToolTip": "AccesoDatos\\Conexion.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAkwFEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T15:27:47.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuarioAccesoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\UsuarioAccesoDatos.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\UsuarioAccesoDatos.cs",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AccesoDatos\\UsuarioAccesoDatos.cs",
+              "RelativeToolTip": "AccesoDatos\\UsuarioAccesoDatos.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwCgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:19:45.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\App.config",
+              "RelativeDocumentMoniker": "AlmacenesApp\\App.config",
+              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\App.config",
+              "RelativeToolTip": "AlmacenesApp\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-14T16:01:01.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Program.cs",
               "RelativeDocumentMoniker": "AlmacenesApp\\Program.cs",
@@ -265,51 +314,11 @@
               "RelativeToolTip": "AlmacenesApp\\Program.cs",
               "ViewState": "AQIAAAMAAAAAAAAAAAAAAA8AAAAoAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T13:37:07.165Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-16T13:37:07.165Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "App.config",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\App.config",
-              "RelativeDocumentMoniker": "AlmacenesApp\\App.config",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\App.config",
-              "RelativeToolTip": "AlmacenesApp\\App.config",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAABpAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-10-14T16:01:01.217Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MenuPrincipal.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\MenuPrincipal.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.cs",
-              "RelativeToolTip": "AlmacenesApp\\MenuPrincipal.cs",
-              "ViewState": "AQIAABsAAAAAAAAAAAAYwCwAAABNAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T17:19:50.594Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "FrmUsuarios.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.Designer.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\FrmUsuarios.Designer.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\FrmUsuarios.Designer.cs",
-              "RelativeToolTip": "AlmacenesApp\\FrmUsuarios.Designer.cs",
-              "ViewState": "AQIAAEMAAAAAAAAAAAAnwFUAAAA5AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T14:28:08.68Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "MenuPrincipal.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\MenuPrincipal.Designer.cs",
               "RelativeDocumentMoniker": "AlmacenesApp\\MenuPrincipal.Designer.cs",
@@ -318,30 +327,6 @@
               "ViewState": "AQIAAGIAAAAAAAAAAAAnwHQAAABOAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T17:22:04.502Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "AlmacenesApp",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\AlmacenesApp.csproj",
-              "RelativeDocumentMoniker": "AlmacenesApp\\AlmacenesApp.csproj",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\AlmacenesApp.csproj",
-              "RelativeToolTip": "AlmacenesApp\\AlmacenesApp.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-10-16T13:50:36.943Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.Designer.cs",
-              "RelativeDocumentMoniker": "AlmacenesApp\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\Lemon\\source\\repos\\AlmacenesApp\\AlmacenesApp\\Form1.Designer.cs",
-              "RelativeToolTip": "AlmacenesApp\\Form1.Designer.cs",
-              "ViewState": "AQIAADsAAAAAAAAAAAAnwFcAAAA5AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T13:36:15.238Z",
               "EditorCaption": ""
             }
           ]
